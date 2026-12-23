@@ -1,4 +1,4 @@
-# ARVV Style
+# Terreverte Style
 
 A style for KDE Plasma 6: rounded corners, transparency and a thin outline. No fixed theme: it uses the system colors.
 

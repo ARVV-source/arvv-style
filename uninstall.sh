@@ -4,5 +4,5 @@
 set -euo pipefail
 plasma-apply-desktoptheme default
 themes=${XDG_DATA_HOME:-$HOME/.local/share}/plasma/desktoptheme
-# arvv-estilo is the old name of this theme
-rm -rf "$themes/arvv-style" "$themes/arvv-estilo"
+# The others are old names of this theme
+rm -rf "$themes/terreverte-style" "$themes/arvv-style" "$themes/arvv-estilo"

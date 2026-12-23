@@ -116,9 +116,9 @@ for name, (r, op, margin, s) in BACKGROUNDS.items():
 (OUTPUT / "metadata.json").write_text(json.dumps({
     "KPackageStructure": "Plasma/Theme",
     "KPlugin": {
-        "Id": "arvv-style", "Name": "ARVV Style", "License": "GPL-3.0-or-later", "Version": "0.1.0",
+        "Id": "terreverte-style", "Name": "Terreverte Style", "License": "GPL-3.0-or-later", "Version": "0.1.0",
         "Description": "Rounded corners and transparency with the system colors",
-        "Name[es]": "ARVV Estilo",
+        "Name[es]": "Terreverte Estilo",
         "Description[es]": "Esquinas redondas y transparencia con los colores del sistema",
         "Category": "", "EnabledByDefault": True,
     },
